@@ -1,0 +1,58 @@
+# Data / datasets
+data/
+dataset/
+datasets/
+raw/
+processed/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.sdf
+*.mol
+*.mol2
+*.pdb
+*.smiles
+*.json
+
+# Trained models / checkpoints
+*.pt
+*.pth
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.sav
+checkpoints/
+runs/
+outputs/
+results/
+models/
+
+# Reports / slides / videos / compressed files
+*.pdf
+*.docx
+*.pptx
+*.mp4
+*.zip
+*.rar
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
